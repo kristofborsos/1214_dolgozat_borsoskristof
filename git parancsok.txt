@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m dolgozat
+git remote add origin https://github.com/kristofborsos/1214_dolgozat_borsoskristof.git
+git push origin master
